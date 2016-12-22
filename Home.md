@@ -1,1 +1,1 @@
-Welcome to the SpericalViewer wiki!
+This is an Electron based viewer for [CrossCode](http://cross-code.com).
