@@ -81,6 +81,55 @@
     <th>Description</th>
   </tr>
   <tr>
+    <td>general</td>
+    <td>General definitions (used in all modules)</td>
+  </tr>
+</table>
+
+Module specific:
+
+-   Items
+-   Savegames
+-   Settings
+-   Status
+
+# app/js/general/ #
+
+<table>
+  <tr>
+    <th>Element</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td>basic</td>
+    <td>Main definitions</td>
+  </tr>
+  <tr>
+    <td>controller</td>
+    <td>Definitions for global Controller</td>
+  </tr>
+  <tr>
+    <td>events</td>
+    <td>Definitions for global Events</td>
+  </tr>
+  <tr>
+    <td>service</td>
+    <td>Global service functions</td>
+  </tr>
+  <tr>
+    <td>struct</td>
+    <td>Function and class objects for struct creation</td>
+  </tr>
+</table>
+
+# app/js/general/basic/ #
+
+<table>
+  <tr>
+    <th>Element</th>
+    <th>Description</th>
+  </tr>
+  <tr>
     <td>env.js</td>
     <td>Global environment definition</td>
   </tr>
@@ -88,36 +137,84 @@
     <td>basic.js</td>
     <td>Basic definition (globals, gameController and menu definition)</td>
   </tr>
+</table>
+
+# app/js/general/controller/ #
+
+<table>
+  <tr>
+    <th>Element</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td>game.js</td>
+    <td>Game data Controller (managed storage for game data; doesn't contain media data)</td>
+  </tr>
+  <tr>
+    <td>image.js</td>
+    <td>Image Controller (managed storage for media data)</td>
+  </tr>
+  <tr>
+    <td>lang.js</td>
+    <td>Language Controller (managed storage for language data)</td>
+  </tr>
+  <tr>
+    <td>memory.js</td>
+    <td>Memory Controller (managed storage for module specific data)</td>
+  </tr>
   <tr>
     <td>menu.js</td>
-    <td>Menu structure</td>
+    <td>Menu Controller (menu logic and storage)</td>
   </tr>
   <tr>
-    <td>gameStorage.js</td>
-    <td>Storage Controller (currently unused)</td>
+    <td>storage.js</td>
+    <td>Game storage Controller (controller for unpacked and parsed gamedata; unused)</td>
   </tr>
+</table>
+
+# app/js/general/events/ #
+
+<table>
   <tr>
-    <td>findFileEntry.js</td>
-    <td>Returns the Container entry point for the linux and windows executables</td>
-  </tr>
-  <tr>
-    <td>imageLink.js</td>
-    <td>Image database definition</td>
+    <th>Element</th>
+    <th>Description</th>
   </tr>
   <tr>
     <td>drop.js</td>
-    <td>Handles drop events, grab the gamedata and store them</td>
+    <td>Handles drop events, gamedata grabber requests</td>
+  </tr>
+</table>
+
+# app/js/general/events/ #
+
+<table>
+  <tr>
+    <th>Element</th>
+    <th>Description</th>
   </tr>
   <tr>
-    <td>statusList.js</td>
-    <td>Generate a html status list based on the stored data</td>
+    <td>containerBeginExec.js</td>
+    <td>Returns the begin for the zip-Container (linux and windows executables)</td>
   </tr>
   <tr>
-    <td>versioner.js</td>
-    <td>Generate a html versions selection based on the stored data</td>
+    <td>gameGrabber.js</td>
+    <td>Grabs the gamedata</td>
+  </tr>
+</table>
+
+# app/js/general/events/ #
+
+<table>
+  <tr>
+    <th>Element</th>
+    <th>Description</th>
   </tr>
   <tr>
-    <td>itemViewer.js</td>
-    <td>Generate a html item table based on the selected version and the stored data</td>
+    <td>menu.js</td>
+    <td>Generates the menu</td>
+  </tr>
+  <tr>
+    <td>version.js</td>
+    <td>Generates the versions selection</td>
   </tr>
 </table>
